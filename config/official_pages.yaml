@@ -1,0 +1,75 @@
+# 官方定价页、活动落地页与博客监控配置
+# 每个页面支持：
+#   id: 唯一标识（用于 snapshots/<id>.txt 文件名）
+#   vendor: 厂商名称
+#   name: 页面说明
+#   category: pricing | promo | startup_credits | blog
+#   url: 官方页面地址
+#   use_playwright: 是否启用 Playwright 渲染动态内容（默认 true）
+#   wait_for_selector: 可选，等待指定 CSS 选择器出现后再提取正文
+#   focus_selectors: 可选，优先提取的区域（例如促销横幅 + 主体）
+#   remove_selectors: 可选，额外剔除的噪音 CSS 选择器
+
+pages:
+  - id: openai-pricing
+    vendor: OpenAI
+    name: OpenAI API Pricing
+    category: pricing
+    url: https://openai.com/api/pricing/
+    use_playwright: true
+
+  - id: openai-chatgpt-pricing
+    vendor: OpenAI
+    name: ChatGPT Plans & Pricing
+    category: pricing
+    url: https://openai.com/chatgpt/pricing/
+    use_playwright: true
+
+  - id: google-gemini-pricing
+    vendor: Google Gemini
+    name: Google AI / Gemini API Pricing
+    category: pricing
+    url: https://ai.google.dev/gemini-api/docs/pricing
+    use_playwright: true
+
+  - id: google-cloud-startups
+    vendor: Google Cloud
+    name: Google for Startups Cloud Program
+    category: startup_credits
+    url: https://cloud.google.com/startup
+    use_playwright: true
+
+  - id: anthropic-pricing
+    vendor: Anthropic
+    name: Anthropic Claude Pricing
+    category: pricing
+    url: https://www.anthropic.com/pricing
+    use_playwright: true
+
+  - id: notion-startups
+    vendor: Notion
+    name: Notion for Startups (Free Credits & Perks)
+    category: startup_credits
+    url: https://www.notion.com/startups
+    use_playwright: true
+
+  - id: hubspot-startups
+    vendor: HubSpot
+    name: HubSpot for Startups Discounts
+    category: startup_credits
+    url: https://www.hubspot.com/startups
+    use_playwright: true
+
+  - id: cloudflare-startups
+    vendor: Cloudflare
+    name: Cloudflare for Startups Program
+    category: startup_credits
+    url: https://www.cloudflare.com/forstartups/
+    use_playwright: true
+
+  - id: aws-activate
+    vendor: AWS
+    name: AWS Activate Startup Credits
+    category: startup_credits
+    url: https://aws.amazon.com/activate/
+    use_playwright: true

@@ -1,0 +1,170 @@
+name: Daily AI & SaaS Deals Monitor
+
+on:
+  schedule:
+    # 每天 UTC 01:00 运行（即北京时间每天早上 09:00）
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "运行模式：all（全部） / fast（仅快速源） / heavy（仅 Playwright 官方页快照）"
+        required: false
+        default: "all"
+        type: choice
+        options:
+          - all
+          - fast
+          - heavy
+      dry_run:
+        description: "仅调试预览（不发送推送，不更新去重状态库与官方页快照）"
+        required: false
+        default: false
+        type: boolean
+      lookback_hours:
+        description: "快速源抓取时间窗口（小时，默认 24）"
+        required: false
+        default: "24"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-deals-monitor
+  cancel-in-progress: false
+
+jobs:
+  # =========================================================================
+  # Job 1: 快速情报源（RSS / Search API / X / TikTok）
+  # 无需安装 Playwright 浏览器，轻量快速、独立超时保护（10 分钟）
+  # =========================================================================
+  fast-sources:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.mode == 'all' || inputs.mode == 'fast' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements.txt
+
+      - name: Install lightweight dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run fast sources monitor (RSS / Search / X / TikTok)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_RSSHUB_BASE_URL: ${{ secrets.X_RSSHUB_BASE_URL }}
+          TIKTOK_API_ENDPOINT: ${{ secrets.TIKTOK_API_ENDPOINT }}
+          TIKTOK_API_KEY: ${{ secrets.TIKTOK_API_KEY }}
+          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          # 可选非敏感变量
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          STATE_BACKEND: ${{ vars.STATE_BACKEND || 'json' }}
+          WEBHOOK_TYPE: ${{ vars.WEBHOOK_TYPE || 'auto' }}
+          ENABLE_RSS: ${{ vars.ENABLE_RSS || 'true' }}
+          ENABLE_TAVILY: ${{ vars.ENABLE_TAVILY || 'true' }}
+          ENABLE_DDG: ${{ vars.ENABLE_DDG || 'true' }}
+          ENABLE_X: ${{ vars.ENABLE_X || 'true' }}
+          ENABLE_TIKTOK: ${{ vars.ENABLE_TIKTOK || 'true' }}
+          NOTIFY_WHEN_EMPTY: ${{ vars.NOTIFY_WHEN_EMPTY || 'false' }}
+          EXTRA_VENDORS: ${{ vars.EXTRA_VENDORS || '' }}
+          X_EXTRA_ACCOUNTS: ${{ vars.X_EXTRA_ACCOUNTS || '' }}
+          SEEN_RETENTION_DAYS: ${{ vars.SEEN_RETENTION_DAYS || '90' }}
+          LOOKBACK_HOURS: ${{ inputs.lookback_hours || '24' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python main.py --mode fast --dry-run --hours "$LOOKBACK_HOURS"
+          else
+            python main.py --mode fast --hours "$LOOKBACK_HOURS"
+          fi
+
+      - name: Commit updated deduplication state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "No changes in data/"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "chore(fast): update deal state store [skip ci]"
+            git push
+          fi
+
+  # =========================================================================
+  # Job 2: 重型快照源（Playwright 官方定价页 / 活动页快照 Diff）
+  # 使用 if: always() 确保即使快速源失败也绝不阻断官方页快照运行，并避免 git push 竞争
+  # =========================================================================
+  heavy-official-pages:
+    needs: [fast-sources]
+    if: ${{ always() && (github.event_name != 'workflow_dispatch' || inputs.mode == 'all' || inputs.mode == 'heavy') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+
+    steps:
+      - name: Checkout latest repository state
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: requirements-playwright.txt
+
+      - name: Install Playwright & dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-playwright.txt
+          python -m playwright install chromium --with-deps
+
+      - name: Run official pages Playwright snapshot diff
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          # 可选非敏感变量
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          STATE_BACKEND: ${{ vars.STATE_BACKEND || 'json' }}
+          WEBHOOK_TYPE: ${{ vars.WEBHOOK_TYPE || 'auto' }}
+          NOTIFY_WHEN_EMPTY: ${{ vars.NOTIFY_WHEN_EMPTY || 'false' }}
+          PLAYWRIGHT_TIMEOUT_MS: ${{ vars.PLAYWRIGHT_TIMEOUT_MS || '25000' }}
+          OFFICIAL_PAGES_SKIP_INITIAL_BASELINE: ${{ vars.OFFICIAL_PAGES_SKIP_INITIAL_BASELINE || 'true' }}
+          SEEN_RETENTION_DAYS: ${{ vars.SEEN_RETENTION_DAYS || '90' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python main.py --mode heavy --dry-run
+          else
+            python main.py --mode heavy
+          fi
+
+      - name: Commit updated snapshots and state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          if [ -z "$(git status --porcelain snapshots/ data/)" ]; then
+            echo "No changes in snapshots/ or data/"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git add snapshots/ data/
+            git commit -m "chore(snapshots): update official page snapshots and state [skip ci]"
+            git push
+          fi
