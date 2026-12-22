@@ -2,8 +2,8 @@ name: Daily AI & SaaS Deals Monitor
 
 on:
   schedule:
-    # 每天 UTC 00:00 运行（即北京时间每天早上 08:00）
-    - cron: "0 0 * * *"
+    # 每天 UTC 13:00 运行（即北京时间每天晚上 21:00）
+    - cron: "0 13 * * *"
   workflow_dispatch:
     inputs:
       mode:

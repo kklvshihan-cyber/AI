@@ -178,7 +178,7 @@ python -m unittest discover -s tests -v
 1. 进入 **Settings** → **Actions** → **General** → **Workflow permissions**，确认启用 **Read and write permissions**（用于自动提交 `data/` 与 `snapshots/`）。
 2. 进入 **Actions** → **Daily AI & SaaS Deals Monitor** → 点击 **Run workflow**：
    - 建议先选 `mode: heavy` 且 `dry_run: false` 跑一次，自动初始化 `snapshots/` 基线文件并提交回仓库。
-   - 再选 `mode: fast` + `dry_run: true` 预览快速源筛选效果，确认无误后日常就会在每天北京时间 **08:00**（UTC `00:00`）自动运行。
+   - 再选 `mode: fast` + `dry_run: true` 预览快速源筛选效果，确认无误后日常就会在每天北京时间 **21:00**（UTC `13:00`）自动运行。
 
 ### 钉钉机器人快速配置说明
 - **自定义关键词模式（推荐）**：在钉钉群机器人安全设置中添加关键词 `优惠`，仅需填写 `WEBHOOK_URL`（GitHub Secrets 或本地 `.env`）。
