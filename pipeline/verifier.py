@@ -127,7 +127,7 @@ def _build_user_prompt(batch: Sequence[RawSignal], now_utc: datetime) -> str:
 class DealVerifier:
     """Gemini-backed structured verifier with deterministic post-filters for expired/shortlink safety."""
 
-    def __init__(self, api_key: str, model: str = "gemini-2.5-flash", batch_size: int = 20) -> None:
+    def __init__(self, api_key: str, model: str = "gemini-3.5-flash-lite", batch_size: int = 20) -> None:
         if not api_key:
             raise ValueError("GEMINI_API_KEY is required to run DealVerifier.")
         self.client = genai.Client(api_key=api_key)
