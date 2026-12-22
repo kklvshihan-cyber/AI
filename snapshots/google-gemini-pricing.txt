@@ -1,0 +1,755 @@
+Skip to main content
+menu_open
+arrow_back
+Get API key
+Gemini Developer API pricing
+content_copy
+check
+Copy page
+Start building free of charge with generous limits, then scale up with prepaid
+and pay-as-you-go pricing for your production-ready applications. To compare reasoning depth, speed, and cost trade-offs across models, see
+Choosing a model
+Free
+For developers and small projects getting started with the Gemini API.
+check_circle
+Limited access to certain models
+Free input & output tokens
+Google AI Studio access
+Content used to improve our products
+Get started for Free
+Paid
+For production applications that require higher volumes and advanced features.
+Higher rate limits for production deployments
+Access to Context caching
+Batch API (50% cost reduction)
+Access to Google's most advanced models
+Content
+not
+used to improve our products
+Upgrade to Paid
+Enterprise
+For enterprise deployments, powered by
+Gemini Enterprise Agent Platform
+All features in Paid, plus optional access to:
+Dedicated support channels
+Advanced security & compliance
+Provisioned throughput
+Volume-based discounts (based on usage)
+ML ops, model garden and more
+Contact Sales
+warning
+Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See
+Upcoming Gemini 4 caching and pricing changes
+Gemini Carbon
+link
+gemini-4-carbon
+Try it in Google AI Studio
+Our most capable reasoning model, built for complex software engineering, deep
+mathematical and scientific problem solving, high factual accuracy, autonomous
+multi-step agents, and long-decode generation up to 1M tokens.
+lightbulb
+Gemini Carbon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Standard
+Batch
+Flex
+Priority
+Contributor
+Feature
+Free Tier
+Paid Tier, per 1M tokens in USD
+Input price
+Not available
+$4.00
+Output price (including thinking tokens)
+$20.00
+Context caching price
+$0.20
+Implicit caching only (explicit caching is not supported).
+Grounding with Google Search
+5,000 free search requests per month (shared across all Gemini 3 and newer models),
+then $14 per 1,000 requests (subject to a
+daily cap
+of 1,500 requests per day).
+Grounding with Google Maps
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000
+search queries.
+Used to improve our products
+A customer-submitted request to Gemini may result in one or
+more queries to Google Search. You will be charged for each individual search
+query performed.
+Gemini Neon
+gemini-4-neon
+Brings frontier-level intelligence with fast end-to-end task completion across
+complex software engineering, knowledge work, and science workflows, featuring a
+unified 1M-token context window and long-decode generation up to 1M tokens.
+Gemini Neon is not available on the Free tier. Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+$3.00
+$15.00
+$0.15
+Gemini Helium
+gemini-helium
+Best-in-class intelligence with speed and efficiency for high-volume workloads,
+parallel subagents, and complex everyday tasks, featuring a unified 1M-token
+context window, five configurable thinking levels, and automatic video
+processing by default.
+Every token the model processes is counted and billed, including thinking tokens and internal tool system instructions and function declarations when using grounding.
+Free of charge
+$1.50
+$7.50
+$0.075
+Yes
+Gemini Hydrogen
+gemini-4-hydrogen
+Brings cutting-edge intelligence to everyone, with speed and efficiency for
+everyday coding and agentic workflows, featuring a unified 1M-token context
+window and long-decode generation up to 1M tokens.
+Gemini Live 1
+gemini-live-1
+Production real-time conversational audio and video model across more than 70
+languages and over 2,000 preset voices, serving on both the Live Interactions
+API (WebRTC and WebSocket) and
+BidiGenerateContent
+. Available on both the Free
+and Paid tiers.
+$0.75 (text)
+$3.00 or $0.005/min (audio)
+$1.00 or ~
+$0.015/min (image/video at 1 FPS)
+$4.50 (text)
+$12.00 or $0.018/min (audio)
+$0.0375 (text)
+$0.15 (audio)
+$0.05 (image/video)
+Implicit caching only (95% discount; explicit caching is not supported).
+Supported
+Gemini Live Duplex 1
+gemini-live-duplex-1
+Full-duplex audio-visual peer model released on
+v1beta
+via
+the Live Interactions API (WebRTC and WebSocket). Available on both the Free
+Paid Tier, in USD
+Session time: audio
+$0.09 per minute, billed per second
+Session time: audio + video (1 FPS)
+$0.105 per minute, billed per second ($0.09 audio + $0.015 video)
+Session time: standby
+$0.02 per minute (see
+Standby billing
+Thinking input (text)
+$1.50 per 1M tokens
+Thinking output (including thoughts and function calls)
+$7.50 per 1M tokens
+Context caching (thinking input)
+$0.075 per 1M tokens (implicit caching only, 95% discount)
+(released on
+) is available
+on both the Free and Paid tiers and is not intended for always-on applications.
+See
+Rate limits
+for concurrent-session
+limits.
+How billing works
+bills on two meters:
+session time
+for the live
+conversation and
+thinking tokens
+for background reasoning and tool calls.
+Session time:
+You pay per second (rounded down to whole seconds) from
+the moment the session connects until it disconnects. This covers
+everything the model hears, sees, and says, including silence while the
+session is open. Each second with an active 1 FPS video frame bills at the
+audio + video rate instead of the audio rate.
+Thinking tokens:
+When the model reasons in the background or calls a
+tool, you pay for that reasoning as text input, cached input, and output
+tokens (including thoughts and function calls). Audio and video the model
+already processes in the session aren't billed again as tokens.
+Grounding with Google Search:
+Billed per search query at the rates
+above.
+Situation
+What you pay
+Connected, talking or silent
+Audio (or audio + video) rate, per second
+Ended (
+interaction.complete
+) or detached (
+interaction.disconnect
+WebRTC session ends with no conversation
+15-second minimum, charged once per
+interaction.id
+WebSocket session
+Exact whole seconds (no minimum)
+Setup fails (capacity, auth, or invalid request)
+Example:
+A 10-minute audio-only call costs $0.90 for session time plus the
+thinking tokens it uses.
+Track your usage:
+The server reports cumulative
+total_audio_seconds
+total_audio_video_seconds
+, and thinking token counts on
+interaction.status_update
+(about every 15 seconds) and on the terminal
+interaction.completed
+interaction.cancelled
+event.
+Standby bills an idle session at a lower rate ($0.02 per minute). To opt in, set
+generation_config.audio_config.standby_config.idle_timeout_seconds
+(5 to 60
+seconds). After the conversation has been quiet for that long, the session
+enters standby and emits
+media.standby
+. It wakes automatically and emits
+media.active
+when the user speaks or your app sends input. Standby is available for WebRTC sessions, with WebSocket support
+to follow.
+Without standby, an open session bills at the full session rate even when
+nobody is speaking. To control cost, call
+session.complete()
+) when the conversation ends or the user leaves (idle or
+detached
+sessions also terminate automatically after the
+60-second
+session_idle_timeout
+Gemini 4 Live
+gemini-4-live
+Real-time multimodal audio model with fast default responses, optional
+configurable thinking levels, over 2,000 preset voices, and Proactive Video.
+$1.00 or $0.002/min (image/video)
+Gemini 4 Live Translate
+gemini-4-live-translate
+Real-time speech-to-speech translation across more than 70 languages with faster
+startup, instant voice replication, and over 2,000 preset voices.
+$3.50 or $0.0053/min
+(audio)
+Output price
+$21.00 or $0.0315/min
+Billing is based on total input and output audio token
+consumption, calculated at a rate of 25 tokens per second of audio, equating to
+an effective price of approximately $0.0368 per minute.
+Gemini Transcribe 1
+gemini-transcribe-1
+Speech-to-text model for pre-recorded audio up to 8 hours with word-level
+timestamps, 8-speaker diarization, 1,000-term custom vocabulary, and Smart
+transcription across up to 93 languages.
+$1.25 or $0.0019/min
+$7.50 or $0.0013/min
+(text)
+Estimated pricing is based on 25 audio tokens per second
+for input and 175 text tokens per minute for output, for an effective blended
+rate of approximately $0.0032 per min ($0.19 per hour) for Gemini Transcribe 1.
+Gemini Transcribe Live 1
+gemini-transcribe-live-1
+Low-latency streaming speech-to-text model on the Live API supporting 8 kHz and
+16 kHz PCM audio, 1,000-term custom vocabulary, and Smart transcription across
+88 languages.
+$2.50 or $0.0038/min
+$15.00 or $0.0026/min
+rate of approximately $0.0064 per min ($0.38 per hour) for Gemini Transcribe Live 1.
+Gemini 3.8 Flash
+gemini-3.8-flash
+Our most intelligent Flash model, engineered for long-horizon software
+engineering, autonomous agents, and complex enterprise workflows.
+$0.75 through December 31, 2026.
+$1.50 starting January 1, 2027.
+$3.75 through December 31, 2026.
+$7.50 starting January 1, 2027.
+$0.075 through December 31, 2026.
+$0.15 starting January 1, 2027.
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026.
+$1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.
+Can be tested in Google AI Studio.
+Gemini 3.6 Flash
+gemini-3.6-flash
+Our previous generation Flash model, balancing speed and multimodal capabilities
+across general agentic and everyday tasks.
+Gemini 3.5 Transcribe
+gemini-3.5-transcribe
+Previous-generation speech-to-text model. We recommend upgrading to
+$2.00 or $0.003/min
+$12.00 or $0.002/min
+Not Supported
+rate of ~
+$0.005 per min for Transcribe.
+Gemini 3.5 Transcribe Live
+gemini-3.5-transcribe-live
+Previous-generation streaming speech-to-text model. We recommend upgrading to
+$3.50 or $0.005/min
+$21.00 or $0.004/min
+$0.009 per min for Live Transcribe.
+Gemini 3.5 Flash-Lite
+gemini-3.5-flash-lite
+A cost-efficient model, optimized for high-volume agentic tasks, translation,
+and simple data processing.
+$0.30 (text / image / video / audio)
+$2.50
+$0.03
+$1.00 / 1,000,000 tokens per hour (storage price)
+Genie 4
+genie-4
+Our real-time interactive world generation model streaming steerable 24 fps
+16:9 video with synchronized 48 kHz stereo audio on the
+Interactions API
+, available on the paid tier of the Gemini API.
+$1.50 (text / reference image)
+$9.00 (text)
+$17.50 (video, audio included)
+Billing is based on emitted video output tokens at
+240
+tokens per frame (
+5,760
+tokens per second at
+24 fps
+), with
+48 kHz
+stereo
+audio bundled into the video token rate. Under Standard pricing (
+$17.50
+per 1M
+video output tokens), this equates to an effective rate of approximately
+$0.10
+per second (
+~$6.05
+per minute). Always call
+complete()
+to end an active
+session and stop billing. Genie 4 does not support the Free tier, Batch API,
+Flex inference, or Priority inference.
+Gemini Omni 1.2 Flash
+gemini-omni-1.2-flash
+Our next-generation video generation and editing model supporting up to 15
+seconds of video generation and editing with native audio, now generally
+available to developers on the paid tier of the Gemini API.
+$1.50 (text / image / video)
+$12.00 (video)
+Billing is based on total output token consumption,
+calculated at a rate of 5,792 tokens per second of 720p video. Under Standard
+pricing ($12.00 per 1M tokens), this equates to an effective price of
+approximately $0.07 per second (~
+$0.70 for a 10s clip, ~
+$1.04 for a 15s clip;
+$0.023/s for 360p at 1,931 tokens/s; $0.104/s for 1080p with upsampling at 8,688
+tokens/s; and $0.209/s for 4K with upsampling at 17,376 tokens/s).
+Gemini 3.8 Live, Gemini 3.8 Live Extended Thinking, and Gemini 3.1 Flash Live Preview
+gemini-3.8-live
+gemini-3.8-live-extended-thinking
+gemini-3.1-flash-live-preview
+Our low-latency, audio-to-audio models optimized for real-time dialogue with
+acoustic nuance detection, numeric precision, and multimodal awareness.
+Gemini 3.5 Live Translate
+gemini-3.5-live-translate-preview
+Our low-latency, real-time speech to speech translation model that supports 70+
+languages.
+Gemini 3.1 Flash-Lite
+gemini-3.1-flash-lite
+$0.25 (text / image / video)
+$0.50 (audio)
+$0.025 (text / image / video)
+$0.05 (audio)
+Gemini 3.1 Pro Preview
+gemini-3.1-pro-preview
+and
+gemini-3.1-pro-preview-customtools
+Our 3rd generation Pro model, built for multimodal understanding, agentic
+capabilities, and vibe-coding.
+$2.00, prompts
+<= 200k tokens
+$4.00, prompts > 200k tokens
+$12.00, prompts
+$18.00, prompts > 200k
+$0.20, prompts
+$0.40, prompts > 200k
+$4.50 / 1,000,000 tokens per hour (storage price)
+Gemini Nano Banana 3 🍌
+gemini-nano-banana-3
+An image generation and conversational editing model featuring native alpha
+transparency, layer decomposition, object segmentation, search-grounded
+generation, and configurable thinking across 1K, 2K, 4K, and 8K resolutions.
+$1.50 (text/image/video)
+$7.50 (text and thinking)
+$30.00 (images)
+Equivalent to $0.0336 per 1K image
+$0.0504 per 2K image
+$0.113 per 4K image
+and $0.3402 per 8K image
+Grounding with Google Web and Image Search
+then $14 per 1,000 requests for text and image-based grounding (subject to a
+Image output is priced at $30 per 1,000,000 tokens
+(Standard) and $15 per 1,000,000 tokens (Batch). Output images at 1K
+(1024x1024px) consume 1,120 tokens ($0.0336 per image for Standard, $0.0168 for
+Batch). Output images at 2K (2048x2048px) consume 1,680 tokens ($0.0504 per
+image for Standard, $0.0252 for Batch). Output images at 4K (4096x4096px)
+consume 3,780 tokens ($0.113 per image for Standard, $0.0567 for Batch). Output
+images at 8K (8192x8192px) consume 11,340 tokens ($0.3402 per image for
+Standard, $0.1701 for Batch). Layered SVG outputs (
+svg_layering
+SVG_LAYERING
+) share the standard text ($7.50 / 1M Standard, $3.75 / 1M Batch)
+and image ($30.00 / 1M Standard, $15.00 / 1M Batch) output token rates rather
+than a separate pricing tier.
+A customer-submitted request to Gemini may result in one
+or more queries to Google Search. You will be charged for each individual search
+query performed. Retrieved context (text or images) provided by Grounding with
+Google Search is not charged as input tokens.
+Gemini Nano Banana 2.1 🍌
+gemini-nano-banana-2.1
+An update to Nano Banana 2 (Gemini 3.1 Flash Image), built for high-efficiency
+image generation and conversational editing with improved visual quality,
+multi-turn character consistency, accurate text rendering, and search-grounded
+generation across 1K, 2K, and 4K resolutions.
+and $0.113 per 4K image
+(1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per image.
+Output images at 2K (2048x2048px) consume 1680 tokens and are equivalent to
+$0.0504 per image. Output images at 4K (4096x4096px) consume 3780 tokens and are
+equivalent to $0.113 per image.
+Gemini 3.1 Flash Image (Nano Banana 2) 🍌
+gemini-3.1-flash-image
+Designed for speed and efficiency, the Gemini 3.1 Flash Image generation model
+is effective for quick, interactive responses and high throughput.
+$0.50 (text/image)
+$3 (text and thinking)
+$60.00 (images)
+Equivalent to $0.045 per 0.5K image
+$0.067 per 1K image
+$0.101 per 2K image
+and $0.151 per 4K image
+***
+Image output is priced at $60 per 1,000,000 tokens. Output
+images at 0.5K (512px) consume 747 tokens and are equivalent to $0.045 per
+image. Output images at 1K (1024x1024px) consume 1120 tokens and are equivalent
+to $0.067 per image. Output images at 2K (2048x2048px) consume 1680 tokens and
+are equivalent to $0.101 per image. Output images at 4K (4096x4096px) consume
+2520 tokens and are equivalent to $0.151 per image.
+Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌
+gemini-3.1-flash-lite-image
+Designed as the efficiency specialist of the image generation family, the Gemini
+3.1 Flash Lite Image model is designed for ultra-low latency and cost-effective
+image generation and editing.
+$0.25 (text/image/video)
+$1.50 (text and thinking)
+Equivalent to $0.0336 per 1K resolution image
+Image output is priced at $30 per 1,000,000 tokens. Output
+images at 1K (1024x1024px) consume 1120 tokens and are equivalent to $0.0336 per
+image.
+Gemini 3.8 Flash TTS
+gemini-3.8-flash-tts
+Our 3.8 Flash Text-to-Speech audio model engineered for studio-grade voice fidelity, expressive acting, and long-form stability.
+$0.50 (text) through December 31, 2026.
+$1.00 (text) starting January 1, 2027.
+$9.00 (audio) through December 31, 2026.
+$18.00 (audio) starting January 1, 2027.
+Equivalent to $0.00225 per 10s audio
+through December 31, 2026.
+Equivalent to $0.0045 per 10s audio
+starting January 1, 2027.
+Audio tokens correspond to 25 tokens per second of audio.
+Gemini 3.8 Flash-Lite TTS
+gemini-3.8-flash-lite-tts
+Our 3.8 Flash-Lite Text-to-Speech audio model optimized for high-throughput, low-latency, and cost-efficient conversational speech.
+$6.00 (audio) through December 31, 2026.
+$12.00 (audio) starting January 1, 2027.
+Equivalent to $0.0015 per 10s audio
+Equivalent to $0.003 per 10s audio
+Gemini 3.1 Flash TTS Preview
+gemini-3.1-flash-tts-preview
+Our 3.1 Flash Text-to-Speech audio model optimized for price-performant,
+low-latency, controllable speech generation.
+$1.00 (text)
+$20.00 (audio)
+Gemini 3 Flash Preview
+gemini-3-flash-preview
+Our legacy Flash model, providing baseline speed and intelligence.
+$0.50 (text / image / video)
+$1.00 (audio)
+$0.05 (text / image / video)
+$0.10 (audio)
+Gemini 3 Pro Image (Nano Banana Pro) 🍌
+gemini-3-pro-image
+Our native image generation model, optimized for speed, flexibility, and
+contextual understanding.
+Text input and output
+is priced the same as
+Gemini 3.1 Pro
+$2.00 (text/image),
+equivalent to $0.0011 per image
+$12.00 (text and thinking)
+$120.00 (images)
+Equivalent to $0.134 per 1K/2K image
+and $0.24 per 4K image
+****
+N/A
+Image input is set at 560 tokens or $0.0011 per image.
+Image output is priced at $120 per 1,000,000 tokens.
+Output images from 1024x1024px (1K) and up to 2048x2048px (2K) consume 1120
+tokens and are equivalent to $0.134 per image. Output images up to 4096x4096px
+(4K) consume 2000 tokens and are equivalent to $0.24 per image.
+Gemini 2.5 Flash-Lite
+gemini-2.5-flash-lite
+A small and cost effective model, built for at scale usage.
+Input price (text, image, video)
+$0.10 (text / image / video)
+$0.30 (audio)
+$0.40
+$0.01 (text / image / video)
+$0.03 (audio)
+Free of charge, up to 500 RPD (limit shared with Flash RPD)
+1,500 RPD (free, limit shared with Flash RPD), then $35 / 1,000 grounded
+prompts
+500 RPD
+1,500 RPD (free), then $25 / 1,000 grounded prompts
+Gemini 2.5 Flash Native Audio (Live API)
+gemini-2.5-flash-native-audio-preview-12-2025
+Our
+Live API
+native audio models optimized for higher quality
+audio outputs with better pacing, voice naturalness, verbosity, and mood.
+$0.50 (text)
+$3.00 (audio / video)
+$2.00 (text)
+$12.00 (audio)
+Gemini 2.5 Flash Image (Nano Banana) 🍌
+gemini-2.5-flash-image
+Warning:
+Gemini 2.5 Flash Image
+) is
+deprecated
+and will be shut
+down on March 15, 2027; migrate to
+Gemini 3.1 Flash Lite Image
+to avoid
+service disruption.
+A native image generation model, optimized for speed, flexibility, and
+Text output is priced at $2.50 per 1M tokens ($1.25 per 1M tokens for Batch and
+Flex, and $4.50 per 1M tokens for Priority).
+$0.30 (text / image)
+$0.039 per image
+images up to 1024x1024px consume 1290 tokens and are equivalent to $0.039 per
+Gemini 2.5 Flash Preview TTS
+gemini-2.5-flash-preview-tts
+Our 2.5 Flash text-to-speech audio model optimized for price-performant,
+$10.00 (audio)
+Gemini 2.5 Pro Preview TTS
+gemini-2.5-pro-preview-tts
+Our 2.5 Pro text-to-speech audio model optimized for powerful, low-latency
+speech generation for more natural outputs and easier to steer prompts.
+Lyria 4
+lyria-4
+Try in AI Studio
+Google's music generation and editing model for 48 kHz stereo songs up to 5
+minutes, instrumental audio references, and iterative song and stem editing.
+Paid Tier, per request in USD
+Lyria 4 (Full Song)
+$0.10 per song
+Billed per request, including each editing turn. Blocked requests aren't billed. See
+Pricing and billing
+Lyria 3.5
+lyria-3.5
+Google's music generation model.
+Lyria 3.5 (Full Song)
+$0.08 per song
+Lyria 3
+lyria-3-clip-preview
+lyria-3-pro-preview
+Google's family of legacy music generation models.
+Lyria 3 Clip Preview (30s)
+$0.04 per song
+Lyria 3 Pro Preview (Full Song)
+Gemini Decision 2
+gemini-decision-2
+Try the API
+Our latest multimodal decision model for yes/no, choice, and score
+evaluations across text, images, video, audio, and PDFs using the
+Decisions API
+Each request bills shared input tokens once, regardless of question count. Each
+question adds tokens for its own instructions, criteria, and formatting, and
+generates zero output tokens.
+Batch API
+isn't supported.
+Input price (text, image, video, audio, PDF)
+Not applicable (0 output tokens)
+Gemini Decision 1
+gemini-decision-1
+Our multimodal decision model for binary, categorical, and rubric evaluations
+across text, images, video, audio, and PDFs using the
+Gemini Embedding 2
+gemini-embedding-2
+Try the
+API
+Our first multimodal embedding model, mapping text, images, video, audio, and
+PDFs into a unified embedding space.
+Text input price
+Image input price
+$0.45 ($0.00012 per image)
+Audio input price
+$6.50 ($0.00016 per second)
+Video input price
+$12.00 ($0.00079 per frame)
+Gemini Embedding
+gemini-embedding-001
+Our first Gemini Embeddings model for text-only use cases.
+Gemini Robotics ER 2 Preview
+gemini-robotics-er-2-preview
+Gemini Robotics ER 2, short for Gemini Robotics Embodied Reasoning 2, is a
+vision-language model endpoint that enables robots to understand their environments
+precisely, supporting agentic orchestration of robots, video progress
+understanding, multi-robot collaboration, and advanced spatial reasoning.
+$1.00 (text / image / video / audio) through December 31, 2026. \\
+$2.00 (text / image / video / audio) starting January 1, 2027.
+$5.00 through December 31, 2026. \\
+$10.00 starting January 1, 2027.
+$0.10 through December 31, 2026. \\
+$0.20 starting January 1, 2027. \\
+$0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. \\
+5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a
+Gemini Robotics ER 2 Streaming Preview
+gemini-robotics-er-2-streaming-preview
+Gemini Robotics ER 2 Streaming is a vision-language model endpoint for robotics
+optimized for real-time text streaming using the Live API. It accepts text,
+image, video, and audio input and supports bidirectional streaming with
+function calling.
+Gemma 4
+Our lightweight, state-of the art, open model built from the same technology
+that powers our Gemini models.
+Context caching (storage)
+Tuning price
+Pricing for tools
+Tools are priced at their own rates, applied to the model using them. Check the
+Models
+page for which tools are available to each model.
+Google Search
+500 RPD free (limit shared for Flash and Flash-Lite).
+Not available for Pro.
+Gemini 2.5 models:
+1,500 RPD free (limit shared for Flash and Flash-Lite).
+Then $35 / 1,000 grounded prompts
+Gemini 3 and newer models:
+5,000 free search requests per month (shared across all Gemini 3 and newer
+models), then $14 per 1,000 requests. (Subject to a default daily cap of
+1,500 requests per day (RPD) per project on the Gemini Developer API.)
+Google Maps
+1,500 RPD free (limit shared for Flash and Flash-Lite)
+10,000 RPD free for Pro.
+Then $25 / 1,000 grounded prompts
+5,000 requests per month (free, shared across all Gemini 3 and newer models), then
+$14 / 1,000 search queries.
+Code execution
+Code execution is billed at the standard token rates for the selected model.
+Costs are determined solely by tool usage; no charges accrue for session
+runtime. Generated code and execution results are billed as
+Output
+tokens
+when created, and as
+Input tokens
+when used by the model in
+its iterative reasoning process.
+URL context
+Charged as input tokens per model pricing.
+Computer use
+Charged as regular tokens per model pricing (e.g., standard
+Gemini 3.8
+Flash
+pricing).
+File search
+Charged for embeddings at
+($0.15 / 1M tokens) or
+rates.
+Retrieved document tokens charged as regular tokens per model pricing.
+Tool retrieval
+No separate charge. The deferred tool list, the tool search instructions, and loaded tool schemas are charged as input tokens per model pricing. Each server-side tool search runs an extra model call whose prompt is reported as tool-use tokens and charged at the input token rate.
+Custom Tools endpoint (Gemini 3.1 Pro Preview)
+Same as
+pricing
+Pricing for agents
+Agent usage costs are calculated based on the underlying token consumption and
+usage of the tools.
+Model
+Tools
+Gemini Deep Research agent
+All model inference is charged at standard Gemini list rates, including
+input,
+output, and intermediate input / reasoning tokens generated during agentic
+loops.
+Tool usage fees apply per existing pricing structure, maintaining standard
+distinctions for Search Grounding (retrieved tokens excluded) versus
+Url_
+context / File Search (retrieved tokens included in all other tools).
+Managed agents in Gemini API
+Environment compute (CPU, memory, sandbox execution) is not billed during
+the preview period.
+Antigravity Agent
+the
+preview period.
+Notes
+Agentic video understanding:
+When using agentic video understanding,
+token usage is variable based on the content loaded by the model rather than
+full video length. This typically results in up to 88% fewer input tokens
+for long-form video, though token counts depend on query complexity and
+dynamic sampling depth (which may exceed 1 FPS for detailed visual
+segments). See
+Agentic video
+understanding
+Document token billing:
+Tokens for the
+DOCUMENT
+modality (for example,
+PDFs) are billed at the image token rate. In API responses, these tokens
+appear under the
+modality within
+promptTokensDetails
+Google AI Studio usage is free of charge in all
+available
+regions
+. See
+Billing FAQs
+for
+details.
+Prices may differ from the prices listed here and the prices offered on
+Gemini Enterprise Agent Platform. For Gemini Enterprise Agent Platform
+prices, see the
+Gemini Enterprise Agent Platform pricing
+page
+If you are using
+dynamic retrieval
+to optimize costs,
+only requests that contain at least one grounding support URL from the web
+in their response are charged for Grounding with Google Search. Costs for
+Gemini always apply. Rate limits are subject to change.
+Search Grounding rate limits:
+On the Gemini Developer API, Grounding
+with Google Search on Gemini 3 and newer models is subject to a default
+daily rate limit of 1,500 requests per day (RPD) per project across all paid
+tiers, resetting daily at midnight Pacific Time. For high-volume production
+workloads requiring higher daily limits, consider using
+Vertex AI
+which provides a default quota of 1,000,000 search queries per day.
+On this page
+expand_less
+chevron_right
+forum
+Developer forum
+list
+Changelog
+spark
+llms.txt
+markdown
+View Markdown
+Helpful?
+thumb_up
+thumb_down
+feedback
+Send feedback
+Press / to filter
+Enable Build notifications
+Disable Build notifications
+Enable autocomplete suggestions while typing
+Disable autocomplete suggestions
+Submit: Ctrl + Enter
+Newline: Enter
+Submit: Enter
+Newline: Shift + Enter
+Copy page as markdown

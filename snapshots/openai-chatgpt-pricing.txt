@@ -1,0 +1,1 @@
+Verification successful. Waiting for openai.com to respond

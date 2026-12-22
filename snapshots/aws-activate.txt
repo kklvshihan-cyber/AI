@@ -1,0 +1,138 @@
+AWS Startups
+Home
+AWS Credits
+AI for Startups
+Insights
+Migrate
+Resources
+Offers
+Build your startup on AWS
+The majority of the top 100 startups globally use AI services on AWS. Get up to $200,000 in AWS Activate Credits and expert support to build what's next.
+Join now
+Play
+Video Player is loading.
+Play Video
+Skip Backward
+Skip Forward
+Mute
+Current Time
+0:00
+Duration
+2:19
+Loaded
+0.00%
+Stream Type
+LIVE
+Seek to live, currently behind live
+Remaining Time
+Playback Rate
+Chapters
+Descriptions
+descriptions off
+, selected
+Captions
+captions settings
+, opens captions settings dialog
+captions off
+Audio Track
+Picture-in-Picture
+Fullscreen
+This is a modal window.
+Beginning of dialog window. Escape will cancel and close the window.
+Text
+Color
+White
+Black
+Red
+Green
+Blue
+Yellow
+Magenta
+Cyan
+Opacity
+Opaque
+Semi-Transparent
+Text Background
+Transparent
+Caption Area Background
+Font Size
+50%
+75%
+100%
+125%
+150%
+175%
+200%
+300%
+400%
+Text Edge Style
+None
+Raised
+Depressed
+Uniform
+Drop shadow
+Font Family
+Proportional Sans-Serif
+Monospace Sans-Serif
+Proportional Serif
+Monospace Serif
+Casual
+Script
+Small Caps
+Reset
+Done
+Close Modal Dialog
+End of dialog window.
+What’s new
+The latest from AWS for Startups.
+Everything for Startups at re:Invent 2026
+Sessions, robotics, live customer demos, 1:1s with AWS experts, and more in the Startup Plaza at Caesars Forum from Nov. 30 to Dec. 4 in Las Vegas.
+Explore the Startup Plaza
+New AWS Startup Advisor Features
+Migrate vibe-coding apps, plan Azure-to-AWS moves, track costs, apply for credits, and discover discounts all from your IDE.
+Read the announcement
+AI Gets Physical: The Global Startups Readiness Index
+One in seven startups is already building AI that works in the real world. See where the readiness gap is and what it means for your startup.
+Download the report
+Home to over 350,000 startups globally
+With nearly 20 years of experience gained from supporting hundreds of thousands of startups that have come before, AWS helps founders prove that their world-changing ideas are possible, at any stage of growth or level of funding. Whether your startup is just starting to ideate an MVP or is on track for an IPO, AWS offers a broad range of programs and resources that will support you to reach your next milestone.
+Innovation powered by AWS
+Millions of customers, including thousands of the fastest-growing startups, use AWS to build fast, keep costs low and prove what is possible.
+Expertise from our startup network
+AWS for Startups comprises former founders and CTOs, venture capitalists, angel investors, and mentors who help today's founders navigate challenges and opportunities.
+Programs and resources to empower success
+From your first line of code to your millionth customer, AWS for Startups provides the technical guidance, business mentorship, and go-to-market resources to help you reach your next milestone.
+Credits to help you test and build
+Apply to receive up to $200,000 in AWS Activate Credits to offset costs on infrastructure, data services, and AI/ML models. Credits are redeemable on third-party models on Amazon Bedrock. AI startups ready to grow may be eligible for additional credits beyond Activate.
+Your go-to-market support
+Co-build, co-market, and co-sell with AWS to accelerate your growth. The AWS Partner Network has more than 140,000 partners from over 200 countries, with 70% headquartered outside of the United States.
+The technology behind the fastest-growing startups
+With AWS, founders leverage the latest cloud and AI technologies to experiment and innovate faster. Accelerate your time from idea to revenue with the broadest and deepest set of services on the most secure cloud.
+Matt Garman at re:Invent 2026
+AWS CEO Matt Garman takes the stage with new launches for the agentic AI era, from next-generation compute to agent platforms and security built for trusted AI.
+Hear from leaders at DoorDash, DuckDB, OpenAI, and more, and see how the depth and breadth of AWS help founders build faster and scale with confidence.
+Support at every stage
+Turn your idea into a business
+You have a big idea that solves a problem, now make it real. Explore articles, videos, and resources built for early-stage founders. Then bring your idea to AWS Startup Advisor and get personalized support tailored to what you're building.
+Learn
+Start building with AWS Startup Advisor
+Build your minimum viable product
+Focus on shipping, not infrastructure. AWS Startup Advisor helps you scaffold your architecture and deploy local code to AWS, right from your IDE. Get up to $200,000 in AWS Activate Credits, with additional credits available for AI startups ready to scale.
+Apply now
+Extend your reach
+Put your product in front of the customers already buying on AWS. List on AWS Marketplace to reach enterprise buyers and shorten your sales cycle.
+Learn more
+Visit AWS Marketplace
+Reach your next milestone
+Whether it's your next funding round, your first enterprise customer, or your next hundred users, tap into mentorship, go-to-market resources, and investor connections through AWS for Startups.
+Get started
+Access credits for every stage
+From first prototype to Series A and beyond. Credits that scale with you.
+Learn More
+Build and deploy faster with Kiro credits designed for startups
+Apply today
+Startups
+Fuel your startup’s growth with up to $200,000 in AWS Activate Credits
+Did you find what you were looking for today?
+Let us know so we can improve the quality of the content on our pages
+Yes

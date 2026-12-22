@@ -1,0 +1,9 @@
+{
+  "id": "openai-chatgpt-pricing",
+  "vendor": "OpenAI",
+  "name": "ChatGPT Plans & Pricing",
+  "url": "https://openai.com/chatgpt/pricing/",
+  "updated_at": "2026-12-22T13:54:06.402707+00:00",
+  "triggered": false,
+  "trigger_categories": []
+}

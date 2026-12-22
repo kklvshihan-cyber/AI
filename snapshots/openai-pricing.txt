@@ -1,0 +1,166 @@
+Business Pricing | OpenAI
+Your Business plan now gives you 3x as much usage with GPT-6.3 Astra as with GPT-6.2 Astra.
+Get started
+(opens in a new window)
+Pricing
+See pricing for our business and enterprise plans.
+Powered by our frontier models
+Our industry-leading models deliver advanced intelligence and multimodal capabilities.
+Choose your processing mode
+Standard
+Batch -50%
+Data residency +10%
+GPT-6.3 Astra
+Our flagship model for your hardest projects.
+Price
+Input:
+$8.00 / 1M tokens
+Cached input:
+$0.40 / 1M tokens
+Output:
+$40.00 / 1M tokens
+GPT-6.2 Sol
+Our go-to model for everyday work, from coding to powering agents at scale.
+$2.00 / 1M tokens
+$0.10 / 1M tokens
+$10.00 / 1M tokens
+GPT-6.1 Terra
+A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing
+$1.00 / 1M tokens
+Cache read:
+$0.05 / 1M tokens
+$5.00 / 1M tokens
+GPT-6 Luna
+Our most efficient model for focused, high-volume tasks.
+$0.01 / 1M tokens
+$0.50 / 1M tokens
+Pricing above reflects standard processing rates for context lengths under 272K.
+Learn more about
+Batch Processing⁠
+and
+Data residency & Regional Processing⁠
+Explore detailed pricing
+Compare all features
+Image models
+Create, edit, and transform images with models built for high-fidelity generation, precise editing, and production creative workflows.
+GPT-Image-2.6 Sunburst
+For workflows where editing precision matters most.
+Image:
+$8.00 / 1M tokens for inputs
+$2.00 / 1M tokens for cached inputs
+$30.00 / 1M tokens for outputs
+Text:
+$5.00 / 1M tokens for inputs
+$1.25 / 1M tokens for cached inputs
+GPT-Image-2.6 Flare
+Our fastest model for high-quality, everyday image generation.
+Low and medium quality image output costs have changed.
+View pricing changes⁠
+Voice models
+Build voice experiences with models for natural, real-time conversation and transcription.
+GPT-Live-1.2
+Natural, expressive voice conversations with live video understanding and simultaneous listening and speaking.
+Audio
+$0.05 per minute
+Live video
++$0.02 per minute when streaming video
+Standby mode
+$0.02 per minute
+GPT-Live-1.1
+A model for natural, expressive voice conversations.
+$0.05 per minute / $0.00083 per second
+GPT-Realtime-2.1
+Our most capable model for realtime voice interactions with advanced reasoning built in.
+Audio:
+$32.00 / 1M tokens for inputs
+$0.40 / 1M tokens for cached inputs
+$64.00 / 1M tokens for outputs
+$4.00 / 1M tokens for inputs
+$24.00 / 1M tokens for outputs
+$0.50 / 1M tokens for cached inputs
+GPT-Realtime-2.1 mini
+Our strongest mini model yet for realtime voice interactions with advanced reasoning built in.
+$10.00 / 1M tokens for inputs
+$0.30 / 1M tokens for cached inputs
+$20.00 / 1M tokens for outputs
+$0.60 / 1M tokens for inputs
+$0.06 / 1M tokens for cached inputs
+$2.40 / 1M tokens for outputs
+$0.80 / 1M tokens for inputs
+$0.08 / 1M tokens for cached inputs
+GPT-Live-Transcribe
+A streaming speech-to-text model that transcribes speech live as the speaker talks.
+$0.017 per minute / $0.00028 per second
+GPT-Transcribe
+A speech-to-text model for asynchronous and batch workloads.
+$0.0045 per minute / $0.00008 per second
+Tools
+Extend model capabilities with built-in tools for retrieval, execution, and external data access.
+Web search
+Retrieve up-to-date information from the web to ground model responses.
+$10.00 / 1k calls
+Search content tokens are free.
+Containers
+Run code and tools in secure, scalable environments alongside your models.
+Now:
+1 GB for $0.03 / 64GB for $1.92 per container
+Starting March 31, 2026:
+1 GB for $0.03 / 64GB for $1.92 per 20-minute session per container
+Service tiers
+Balance performance, predictable costs, and availability based on your needs.
+Batch API
+Save 50% on inputs and outputs with the Batch API and run tasks asynchronously over 24 hours.
+Learn more
+Fast mode
+Offers reliable, high-speed performance with the flexibility to pay-as-you-go.
+Flex processing
+Provides lower costs for requests in exchange for slower response times and occasional resource unavailability. Ideal for non-production or lower priority tasks.
+Enterprise offerings
+Contact our sales team to learn more about
+Data residency
+Scale Tier
+Reserved Capacity
+designed for cutting-edge customers running larger workloads.
+Contact sales
+FAQ
+Which model should I use?
+We recommend that developers use our large and mini GPT models for everyday tasks. Our large GPT models generally perform better on a wide range of tasks, while our mini GPT models are fast and inexpensive for simpler tasks.
+Our large and mini reasoning models are ideal for complex, multi-step tasks and STEM use cases that require deep thinking about tough problems. You can choose the mini reasoning model if you’re looking for a faster, more inexpensive option.
+We recommend experimenting with all of these models in the
+Playground⁠⁠
+to explore which models provide the best price performance trade-off for your usage.
+Do you offer an enterprise package or SLAs?
+We offer different tiers of access to our enterprise customers that include SLAs, lower latency, and more. Please
+contact our sales team
+to learn more.
+Will I be charged for API usage in the Playground?
+Yes, we treat Playground usage the same as regular API usage. You will be billed at the per-token input and output prices mentioned above.
+How will I know how many tokens I’ve used each month?
+A token is a mathematical representation of natural language. Log in to your account to view your
+usage tracking dashboard
+. This dashboard will show you how many tokens you’ve used during the current and past billing cycles.
+How can I manage my spending on the API platform?
+You can set a monthly budget in
+your billing settings⁠
+, after which we’ll stop serving your requests. There may be a delay in enforcing the limit, and you are responsible for any overage incurred. You can also configure an email notification threshold to receive an email alert once you cross that threshold each month. We recommend checking your
+regularly to monitor your spend.
+For customers managing work with Projects, you can
+set and manage billing restrictions per project
+⁠ in the Dashboard.
+Is access to the API included in ChatGPT Plus, Business, Enterprise or Edu?
+No, OpenAI APIs are billed separately from ChatGPT Plus, Business, Enterprise and Edu. ChatGPT subscription pricing can be found at
+openai.com/chatgpt/pricing/
+How is pricing calculated for images?
+Images are converted into tokens and charged per token. Text models price image tokens at standard text token rates, while GPT Image and gpt-realtime uses a separate image token rate. Models like gpt-4.1-mini, gpt-4.1-nano, and o4-mini convert images into tokens differently.
+Learn more in our docs⁠
+Start creating with OpenAI’s powerful models.
+Get OpenAI for Business updates
+Product updates, practical guides, upcoming events, and more.
+Email address *
+By subscribing, you agree to receive emails from OpenAI. You can unsubscribe at any time. Read our
+Privacy Policy
+Subscribe
+First Name:
+Last Name:
+Email Address:
+Submit

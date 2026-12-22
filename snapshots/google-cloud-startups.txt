@@ -1,0 +1,683 @@
+Google for Startups Cloud Program
+Build faster. Go further.
+Run your startup on the same cloud trusted by nearly all generative AI unicorns. Accelerate your roadmap with a unified AI stack, dedicated technical support, and up to $350,000 in credits to keep your momentum moving forward—further and faster.
+Apply now
+Strategic support from MVP to scale
+Access the credits, AI models, and technical guidance built for where you are today
+Stage: Prototyping
+Build your MVP
+Momentum starts with a catalyst. Get instant access to our rapid prototyping environment to validate your vision.
+Instant access
+Start building in AI Studio
+Key benefits
+Get and manage API keys in one place.
+Experiment with state-of-the-art Google models, like Gemini, Gemini Omni, Nano Banana, and more.
+Bring anything to life with a prompt in Build mode.
+Criteria
+For pre-funded builders and new Google Cloud customers founding digital-native products.
+Stage: Pre-Seed to Series A
+Grow and scale
+Build and secure your stack on the platform where compute, data, and AI integrate seamlessly.
+Up to $350k in Cloud credits
+Apply to the program
+Up to $350,000 in Cloud credits over two years.¹
+Credits for frontier models like Gemini and Gemma.²
+Technical and product training and how-to-guides such as Google Skills.
+12 months of Google Workspace Business Plus at no extra cost.³
+Monthly Google Maps Platform credits.
+As you grow unlock dedicated help from Google, with Startup Success Managers and Customer Engineering teams to help you grow.⁵
+For startups with Pre-Seed to Series A funding, founded within the last 3-5 years.
+Why build on Google Cloud?
+Build a full-stack agent
+Ship faster by reducing the infrastructure plumbing of agent development. Build on the only unified, secure-by-design AI stack where models, data, and memory work together from day one. Deploy working agents in under 100 lines of code, connect directly to your live database, and scale with up to 80% better performance per dollar.
+Learn more
+Freedom to develop your way
+Shape your tech stack on your terms without vendor lock-in. Deploy open-weight models like Gemma, or choose from over 200 models, including Claude, via a single API.
+Connect agents to your tools with open MCP, and ground directly on your live data wherever it lives.
+Innovate with cutting-edge AI
+Build with the same models and infrastructure that power Google. Gain a direct pipeline to production-ready innovation with our flagship Gemini models and integrated multimodal stack.
+Build faster
+Secure your runway with up to $350,000 in credits to build your product. As you scale, reach enterprise buyers and sell alongside Google sales teams by listing on Google Cloud Marketplace, where buyers can draw down from existing committed spend.
+One unified AI tech stack
+Radically open architecture
+Build with Google DeepMind
+Fuel your runway and revenue
+Startups building with Cloud
+Discover success stories
+pause
+Programs and opportunities
+Online events and trainings
+Sharpen your execution with on-demand AI curriculums designed to turn prototypes into production-ready businesses.
+Start learning
+Gemini Startup Forum
+Get best-practices, technical insights and a community of fellow founders and Google experts building the future of AI at the Gemini Startup Forum.
+Join the forum
+Equity-free accelerators
+Join specialized cohorts for intensive technical residency, mentorship, and direct access to Google research labs.
+Find accelerators
+Questions? We have answers.
+Frequently asked questions from startups to help you on your journey.
+Expand all
+What are the different program tiers available?
+Start ($2k) tier is designed for startups founded in the past 2 years, with a working MVP, a clear business model, and plans to seek venture funding soon.
+Our Funded program tiers (Scale, and Scale AI) range from $200K - $350k in credits, and are designed for growing startups with verifiable Pre-Seed to Series A funding. Explore the complete eligibility criteria and tier-specific benefits
+here.
+Are there any restrictions for acceptance into the program?
+We are unable to accept companies that have IPO’d or been acquired, educational institutions, government entities, nonprofits, personal blogs or content, dev shops, consultancies or agencies, cryptocurrency mining companies, or a company distributing tokens contrary to regulatory guidance in its jurisdiction. Acceptance to this program may also be determined by company age, company stage, past or present Google Cloud credit usage, as well as total amount and type of funding. Customers must be located in a region where Google Cloud is available in GA, and available through self-service purchasing (for example, without any specialized contracts or terms of sale). Customers are not eligible for credits if they operate a business outside of Google Acceptable Use Policy (AUP) or a business that involves any regulated industry or sector. Credits may only be used by the original applicant and cannot be shared, split, or resold; doing so will result in termination of credits and program enrollment.
+What do I need before I apply?
+To streamline the application process please ensure you have the following:
+Billing account ID
+: This is the 18-character Google Cloud billing account ID which can be found in your console here. Upon approval credits will be issued directly to this account so please be sure you select the correct one for your startup in the application process.
+Business email
+: Be sure your email address matches your startup public website domain. If these do not match, you may be asked to provide additional supporting information.
+Active business website
+Your website should be active and reachable, and describe your company, team/founder, and product(s). We screen for sites that are AI generated, and may reject your application if it contains a high volume of AI generated text, image, or other content. Empty sites or placeholder sites will not be considered, but you can always apply when your site is ready.
+Which billing account ID do I apply with?
+We auto-populate your billing account ID based on the Google Cloud account associated with the business email address you provided. Some companies may have multiple billing IDs attached to each account. Upon approval, credits will be deposited into the Google Cloud billing account you have selected in your application, so please double check this is the right account and is attached to the GCP Projects you want to use your credits with.
+In order to be approved for credits, your company website domain must match your email domain (for example, if your company is
+coolstartup.com
+you must be applying and communicating from a @
+email address). Your GCP Account and Billing ID must also be owned and Administrated by a user with a @
+domain, to ensure the account receiving credits is the same as the company applying. Please check to ensure you are using the right email address and billing account before you submit your application.
+How does Google Cloud decide whether my startup gets accepted and how many credits it receives?
+Google Cloud assesses startups based on funding stage, funding type, business model, founder experience, and product usage. We also consider additional information like your company vertical, age, growth trajectory, and so on. Our program eligibility criteria changes over time, and we will email you regarding your application status if additional information is needed. As outlined in our Terms of Service, acceptance to this program is at the sole discretion of Google Cloud.
+Please note that non-venture funding like private equity, bank loans government innovation programs, grants, crowdfunding, or friends and family do not qualify for the Scale tier. However, the startup may be evaluated for other program tiers.
+When will I be informed about whether or not my startup has been accepted?
+In most cases, you will receive an acceptance or rejection email from Google within 5-7 days. Applications with missing information or specialized processing may take 10 days or more. Please check your Spam or Bulk folders, depending on your email settings, as responses are automated and can land in these folders for some users.
+Can my credits be applied to Google Cloud products like Google Workspace, Google Maps Platform, or Google Ads?
+The Google Cloud credits you receive as part of the program can be used for most Google Cloud platform products that are owned and built by Google, and used in a pay-as-you-go (PayG) or consumption billed format. Google Cloud platform products billed on a subscription basis are not included in this offer. Please remember that Startup credits cannot be applied to any third-party products purchased through Model Garden or Google Cloud Marketplace.
+Other Google products outside of Cloud, like Google Workspace, Google Maps platform, and Google Ads are issued as separate credits or discounts. Details about these other offers will be provided in your Program welcome email.
+I have multiple emails for my business. What email should I use when applying?
+Ensure that the business email you use in your application matches your startup website domain. If needed, you can create a matching business email account with Google Workspace or use
+Google Cloud Identity
+to set up your Google Cloud account.
+I cannot find my billing account ID. Where do I access this?
+You create this ID when you sign up as a new Google Cloud account user. If you already have a Google Cloud account, access your console, navigate to 'Billing', then 'Manage your billing account' to view your 18-character ID.
+Can I re-apply if I participated in this program a few years ago but did not use my credits?
+You may still be eligible for credits if you did not use your credits in a previous enrollment, and still meet all in-year program eligibility requirements. Please check your
+Google Cloud Console
+where you can review your past and current credits. Program qualifications change annually, and enrollment in a previous year does not guarantee re-enrollment or eligibility for the current year.
+What can I do if my application is rejected?
+If rejected, you will receive a response email from Google outlining the steps you can take next. For some customers, the step will be a quick fix to your account settings or identity records. For others, you will be redirected to other Google Cloud programs like our $300 Free Trial or getting started with AI Studio. Most tiers of the Google for Startups Cloud Program require verifiable Pre-Seed to Series A funding, from a known investor. If you are rejected because your company does not yet meet a funding threshold, we encourage you to re-apply in the future as you continue to raise and grow.
+How to proceed if I am a stealth startup?
+Currently, we support Stealth founders through investor referrals. If your company is funded but operating in Stealth, please ask your Accelerator or VC to help verify your status with Google. To expedite Stealth processing times, please be sure to enter your VCs, investors, or Accelerator affiliations in your application form. For founders who are Stealth and unfunded, please wait to apply for credits until your product launches, as a working website describing your business, team, and product(s) will be required to be considered for this program.
+AI startups:
+Year 1: 100% up to $250,000 USD in Google Cloud credits; Year 2: 20% up to an additional $100,000 USD in Google Cloud credits.
+Other startups:
+Year 1: 100% up to $100,000 USD in Google Cloud credits; Year 2: 20% up to an additional $100,000 USD in Google Cloud credits.
+2. Third-party models are billed directly and are not covered by the program credits.
+3. Company domain must not have been subscribed to a paid Google Workspace plan from within 90 days of applying to the Google for Startups Cloud Program, to the day the benefit is requested. Separate application required .
+4. Separate application required for Maps benefit.
+﻿5. Terms apply depending on your assigned
+tier
+6. Pre-Seed to Series A funding within the last 3-5 years (depending on program tier).
+*Acceptance into this program is at the sole discretion of Google Cloud. We are unable to accept companies that have IPO’d or been acquired, educational institutions, government entities, nonprofits, personal blogs or content, dev shops, consultancies or agencies, cryptocurrency mining companies, or a company distributing tokens contrary to regulatory guidance in its jurisdiction. Acceptance to this program may also be determined by company age, company stage, past or present Google Cloud credit usage, as well as total amount and type of funding. Credits may only be used by the original applicant and cannot be shared, split, or resold; doing so will result in termination of credits and program enrollment.
+*Credits can be applied toward eligible products in the
+Google Cloud Services catalog
+. Offer applies solely to Google-owned and built first-party (1P) Google Cloud Platform products billed on a pay-as-you-go (PayG) or consumption basis. All 1P products billed through subscription, pre-pay, or annual license are excluded, as are all third-party (3P) products and services, including any 3P offerings listed in Google Cloud Marketplace or Model Garden.
+menu
+search
+send
+Docs
+Support
+Console
+Sign in
+Start free
+Startups
+Perks
+Success stories
+Contact us
+close
+Accelerate your digital transformation
+Whether your business is early in its journey or well on its way to digital transformation, Google Cloud can help solve your toughest challenges.
+Why Google Cloud
+Top reasons businesses choose us.
+AI and Agents
+Get enterprise-ready AI.
+Multicloud
+Run your apps wherever you need them.
+Global infrastructure
+Build on the same infrastructure as Google.
+Data Cloud
+Make smarter decisions with unified data.
+Modern Infrastructure Cloud
+Next generation of cloud infrastructure.
+Security
+Protect your users, data, and apps.
+Productivity and collaboration
+Connect your teams with AI-powered apps.
+Reports and insights
+Executive insights
+Curated C-suite perspectives.
+Analyst reports
+Read what industry analysts say about us.
+Whitepapers
+Browse and download popular whitepapers.
+Customer stories
+Explore case studies and videos.
+Industry Solutions
+Application Modernization
+Artificial Intelligence
+APIs and Applications
+Data Analytics
+Databases
+Infrastructure Modernization
+Productivity and Collaboration
+Startups and SMB
+See all solutions
+Reduce cost, increase operational agility, and capture new market opportunities.
+Retail
+Analytics and collaboration tools for the retail value chain.
+Consumer Packaged Goods
+Solutions for CPG digital transformation and brand growth.
+Financial Services
+Computing, data management, and analytics tools for financial services.
+Healthcare and Life Sciences
+Advance research at scale and empower healthcare innovation.
+Media and Entertainment
+Solutions for content production and distribution operations.
+Telecommunications
+Hybrid and multi-cloud services to deploy and monetize 5G.
+Games
+AI-driven solutions to build and scale games faster.
+Manufacturing
+Migration and AI tools to optimize the manufacturing value chain.
+Supply Chain and Logistics
+Enable sustainable, efficient, and resilient data-driven operations across supply chain and logistics operations.
+Government
+Data storage, AI, and analytics solutions for government agencies.
+Education
+Teaching tools to provide more engaging learning experiences.
+Not seeing what you're looking for?
+See all industry solutions
+Modernize, automate, and scale your application and data portfolio using enterprise AI, intelligent engineering practices, and cloud-native infrastructure.
+Google Cloud Modernize
+Unified program and AI-powered tools for end-to-end cloud migration and modernization.
+Application Modernization with AI
+AI-assisted code refactoring, assessment, and transformation for legacy applications.
+Gemini for business
+One universal agent for everyone at work. One governed platform to build on.
+AI Hypercomputer
+Integrated supercomputing architecture to train, tune, and serve AI workloads.
+Mainframe Modernization
+Automated tools and AI-driven guidance for moving your mainframe apps to the cloud.
+Database Modernization
+Fully managed database services to migrate, manage, and modernize enterprise data.
+Data Lake Modernization
+Unify and govern multimodal data on an open, high-performance cloud data lake.
+Data Warehouse Modernization
+Migrate and modernize your enterprise data warehouse for serverless analytics and AI.
+APIs
+Unlock legacy applications and build new digital channels using APIs and automation.
+Platform Eng
+Managed services and golden paths to build, manage, and scale internal developer platforms.
+DevOps Best Practices
+Processes and resources for implementing DevOps in your org.
+SRE Principles
+Tools and resources for adopting SRE in your org.
+Add intelligence and efficiency to your business with AI and machine learning.
+Gemini for customer experience
+Build and manage agents that live across the entire customer lifecycle.
+AI Commerce Search
+Google-quality search and product recommendations for retailers.
+Physical AI
+Simulate, train, and operate the next generation of robots, autonomous vehicles, industrial devices, and machines.
+Speed up the pace of innovation without coding, using APIs, apps, and automation.
+New Business Channels Using APIs
+Attract and empower an ecosystem of developers and partners.
+Unlocking Legacy Applications Using APIs
+Cloud services for extending and modernizing legacy apps.
+Open Banking APIx
+Simplify and accelerate secure delivery of open banking compliant APIs.
+Generate instant insights from data at any scale with a serverless, fully managed analytics platform that significantly simplifies analytics.
+Data Migration
+Migrate and modernize your data warehouse and data lakes with AI-powered migration services.
+Data Lakehouse
+Unify and govern your multimodal data with a high-performance and open data lakehouse.
+Real-time Analytics
+Insights from ingesting, processing, and analyzing event streams.
+Marketing Analytics
+Solutions for collecting, analyzing, and activating customer data.
+Datasets
+Data from Google, public, and commercial providers to enrich your analytics and AI initiatives.
+Business Intelligence
+Solutions for modernizing your BI stack and creating rich data experiences.
+Data Analytics Agents
+Built-in agents for data lifecycle and tools to build your own agents.
+Geospatial Analytics
+A comprehensive platform to solve for geospatial use cases at scale.
+Data Science
+Managed services and integrated workflows to build, manage, and scale data science.
+Migrate and manage enterprise data with security, reliability, high availability, and fully managed data services.
+Database Migration
+Guides and tools to simplify your database migration life cycle.
+Upgrades to modernize your operational database infrastructure.
+Databases for Games
+Build global, live games with Google Cloud databases.
+Google Cloud Databases
+Database services to migrate, manage, and modernize data.
+Migrate Oracle workloads to Google Cloud
+Rehost, replatform, rewrite your Oracle workloads.
+Open Source Databases
+Fully managed open source databases with enterprise-grade support.
+SQL Server on Google Cloud
+Options for running SQL Server virtual machines on Google Cloud.
+Gemini for Databases
+Supercharge database development and management with AI.
+Migrate core systems rapidly and modernize enterprise workloads with AI-powered infrastructure and automated cloud solutions.
+Rapid Migration and Modernization Program (RaMP)
+End-to-end migration program to simplify and accelerate your path to the cloud.
+Data Center Exits
+Migration solutions for moving VMs, apps, databases, and workloads out of data centers.
+Application Modernization & Migration
+Discovery, assessment, and migration tools for moving and modernizing applications.
+Database Modernization & Migration
+Cross-Cloud Networking
+Simplify hybrid and multicloud networking, and secure your workloads, data, and users.
+High Performance Computing (HPC)
+Compute, storage, and networking options to support any high-performance workload.
+VMware
+Fully managed, native VMware Cloud Foundation software stack on Google Cloud.
+SAP
+Certified infrastructure and AI solutions for running SAP applications and SAP HANA.
+Windows
+Tools, licenses, and partner solutions for running enterprise Windows workloads.
+Change the way teams work with solutions designed for humans and built for impact.
+Google Workspace
+Collaboration and productivity tools for enterprises.
+Google Workspace Essentials
+Secure video meetings and modern collaboration for teams.
+Cloud Identity
+Unified platform for IT admins to manage user devices and apps.
+Chrome Enterprise
+ChromeOS, Chrome Browser, and Chrome devices built for business.
+Detect, investigate, and respond to online threats to help protect your business.
+Agentic SOC
+Delivering better security outcomes with AI agents.
+Web App and API Protection
+Threat and fraud protection for your web applications and APIs.
+Security and Resilience Framework
+Solutions for each phase of the security and resilience life cycle.
+Risk and compliance as code (RCaC)
+Solution to modernize your governance, risk, and compliance function with automation.
+Software Supply Chain Security
+Solution for improving end-to-end software supply chain security.
+Security Foundation
+Recommended products to help achieve a strong security posture.
+Google Cloud Cybershield™
+Strengthen nationwide cyber defense.
+Accelerate startup and SMB growth with tailored solutions and programs.
+Startup Program
+Get financial, business, and technical support to take your startup to the next level.
+Small and Medium Business
+Explore solutions for web hosting, app development, AI, and analytics.
+Software as a Service
+Build better SaaS products, scale efficiently, and grow your business.
+Featured Products
+AI and Machine Learning
+Compute
+Containers
+Developer Tools
+Distributed Cloud
+Hybrid and Multicloud
+Industry Specific
+Integration Services
+Management Tools
+Maps and Geospatial
+Media Services
+Migration
+Networking
+Operations
+Security and Identity
+Serverless
+Storage
+See all products (100+)
+Gemini platform
+Unified platform and API for ML models, generative AI, and agent building.
+Compute Engine
+Virtual machines running in Google’s data center.
+Cloud Storage
+Object storage that’s secure, durable, and scalable.
+BigQuery
+Autonomous data to AI platform for analytics and data science.
+Cloud Run
+Fully managed environment for running containerized apps.
+Google Kubernetes Engine
+Managed environment for running containerized apps.
+Looker
+Platform for BI, data applications, and embedded analytics.
+Apigee API Management
+Manage the full life cycle of APIs anywhere with visibility and control.
+Cloud SQL
+Relational database services for MySQL, PostgreSQL and SQL Server.
+Cloud CDN
+Content delivery network for delivering web and video.
+Model Garden
+Single place to discover over 200 models from Google and Google partners.
+Customer Experience Agent Studio
+Build conversational AI with both deterministic and gen AI functionality.
+Agent Search
+Build Google-quality search for your enterprise apps and experiences.
+Speech-to-Text
+Speech recognition and transcription across 125 languages.
+Text-to-Speech
+Speech synthesis in 220+ voices and 40+ languages.
+Translation AI
+Language detection, translation, and glossary support.
+Vision AI
+Custom and pre-trained models to detect emotion, text, and more.
+Contact Center as a Service
+Omnichannel contact center solution that is native to the cloud.
+See all AI and machine learning products
+Data Studio
+Interactive data suite for dashboarding, reporting, and analytics.
+App Engine
+Serverless application platform for apps and back ends.
+Cloud GPUs
+GPUs for ML, scientific computing, and 3D visualization.
+Migrate to Virtual Machines
+Server and virtual machine migration to Compute Engine.
+Spot VMs
+Compute instances for batch jobs and fault-tolerant workloads.
+Batch
+Fully managed service for scheduling batch jobs.
+Sole-Tenant Nodes
+Dedicated hardware for compliance, licensing, and management.
+Bare Metal
+Infrastructure to run specialized workloads on Google Cloud.
+Recommender
+Usage recommendations for Google Cloud products and services.
+VMware Engine
+Fully managed, native VMware Cloud Foundation software stack.
+See all compute products
+Cloud Build
+Solution for running build steps in a Docker container.
+Artifact Registry
+Package manager for build artifacts and dependencies.
+Cloud Code
+IDE support to write, run, and debug Kubernetes applications.
+Cloud Deploy
+Fully managed continuous delivery to GKE and Cloud Run.
+Migrate to Containers
+Components for migrating VMs into system containers on GKE.
+Deep Learning Containers
+Containers with data science frameworks, libraries, and tools.
+Knative
+Components to create Kubernetes-native cloud-based software.
+Managed Service for Apache Spark
+Zero-ops serverless or managed clusters, accelerated by Lightning Engine.
+Dataflow
+Real-time analytics for stream and batch processing.
+Lakehouse
+Open lakehouse platform with enterprise storage and performance capabilities.
+Pub/Sub
+Messaging service for event ingestion and delivery.
+Managed Service for Apache Airflow
+Workflow orchestration service built on Apache Airflow.
+Knowledge Catalog
+Always-on catalog for AI that provides universal context for agents.
+Data Analytics Migration Services
+Free-to-use, cloud-native and AI-powered data migration services.
+Managed Service for Apache Kafka
+Managed Kafka service to operate highly available Apache Kafka clusters.
+See all data analytics products
+AlloyDB for PostgreSQL
+Fully managed, PostgreSQL-compatible database for enterprise workloads.
+Fully managed database for MySQL, PostgreSQL, and SQL Server.
+Firestore
+Highly scalable and serverless NoSQL document database, with MongoDB compatibility.
+Spanner
+Cloud-native relational database with unlimited scale and 99.999% availability.
+Bigtable
+Cloud-native wide-column database for large-scale, low-latency workloads.
+Datastream
+Serverless change data capture and replication service.
+Database Migration Service
+Serverless, minimal downtime migrations to Cloud SQL.
+Bare Metal Solution
+Fully managed infrastructure for your Oracle workloads.
+Memorystore
+Fully managed Redis and Memcached for sub-millisecond data access.
+Universal package manager for build artifacts and dependencies.
+Continuous integration and continuous delivery platform.
+Cloud Deployment Manager
+Service for creating and managing Google Cloud resources.
+Cloud SDK
+Command-line tools and libraries for Google Cloud.
+Cloud Scheduler
+Cron job scheduler for task automation and management.
+Cloud Source Repositories
+Private Git repository to store, manage, and track code.
+Infrastructure Manager
+Automate infrastructure management with Terraform.
+Cloud Workstations
+Managed and secure development environments in the cloud.
+Gemini Code Assist
+AI-powered assistant available across Google Cloud and your IDE.
+See all developer tools
+Google Distributed Cloud Connected
+Distributed cloud services for edge workloads.
+Google Distributed Cloud Air-gapped
+Distributed cloud for air-gapped workloads.
+API management, development, and security platform.
+Tool to move workloads and existing applications to GKE.
+Service for executing builds on Google Cloud infrastructure.
+Observability
+Monitoring, logging, and application performance suite.
+Cloud Service Mesh
+Fully managed service mesh based on Envoy and Istio.
+Google Distributed Cloud
+Fully managed solutions for the edge and data centers.
+Anti Money Laundering AI
+Detect suspicious, potential money laundering activity with AI.
+Cloud Healthcare API
+Solution for bridging existing care systems and apps on Google Cloud.
+Device Connect for Fitbit
+Gain a 360-degree patient view with connected Fitbit data on Google Cloud.
+Telecom Network Automation
+Ready to use cloud-native automation for telecom networks.
+Telecom Data Fabric
+Telecom data management and analytics with an automated approach.
+Telecom Subscriber Insights
+Ingests data to improve subscriber acquisition and retention.
+Spectrum Access System (SAS)
+Controls fundamental access to the Citizens Broadband Radio Service (CBRS).
+Application Integration
+Connect to 3rd party apps and enable data consistency without code.
+Workflows
+Workflow orchestration for serverless products and API services.
+Cloud Tasks
+Task management service for asynchronous task execution.
+Cloud Data Fusion
+Data integration for building and managing data pipelines.
+Eventarc
+Build an event-driven architecture that can connect any service.
+Cloud Shell
+Interactive shell environment with a built-in command line.
+Cloud console
+Web-based interface for managing and monitoring cloud apps.
+Cloud Endpoints
+Deployment and development management for APIs on Google Cloud.
+Cloud IAM
+Permissions management system for Google Cloud resources.
+Cloud APIs
+Programmatic interfaces for Google Cloud services.
+Service Catalog
+Service catalog for admins managing internal enterprise solutions.
+Cost Management
+Tools for monitoring, controlling, and optimizing your costs.
+Carbon Footprint
+Dashboard to view and export Google Cloud carbon emissions reports.
+Config Connector
+Kubernetes add-on for managing Google Cloud resources.
+Active Assist
+Tools for easily managing performance, security, and cost.
+See all management tools
+Earth Engine
+Geospatial platform for Earth observation data and analysis.
+Google Maps Platform
+Create immersive location experiences and improve business operations.
+Content delivery network for serving web and video content.
+Live Stream API
+Service to convert live video and package for streaming.
+OpenCue
+Open source render manager for visual effects and animation.
+Transcoder API
+Convert video files and package them for optimized delivery.
+Video Stitcher API
+Service for dynamic or server side ad insertion.
+Migration Center
+Unified platform for migrating and modernizing with Google Cloud.
+Application Migration
+App migration to the cloud for low-cost refresh cycles.
+Components for migrating VMs and physical servers to Compute Engine.
+Cloud Foundation Toolkit
+Reference templates for Deployment Manager and Terraform.
+Streamlined data warehouse and data lake migration tooling and incentives.
+Rapid Migration and Modernization Program
+End-to-end migration program to simplify your path to the cloud.
+Transfer Appliance
+Storage server for moving large volumes of data to Google Cloud.
+Storage Transfer Service
+Data transfers from online and on-premises sources to Cloud Storage.
+Migrate and run your VMware workloads natively on Google Cloud.
+Cloud Armor
+Security policies and defense against web and DDoS attacks.
+Cloud CDN and Media CDN
+Cloud DNS
+Domain name system for reliable and low-latency name lookups.
+Cloud Load Balancing
+Service for distributing traffic across applications and regions.
+Cloud NAT
+NAT service for giving private instances internet access.
+Cloud Connectivity
+Connectivity options for VPN, peering, and enterprise needs.
+Network Connectivity Center
+Connectivity management to help simplify and scale networks.
+Network Intelligence Center
+Network monitoring, verification, and optimization platform.
+Network Service Tiers
+Cloud network options based on performance, availability, and cost.
+Virtual Private Cloud
+Single VPC for an entire organization, isolated within projects.
+Private Service Connect
+Secure connection between your VPC and services.
+See all networking products
+Cloud Logging
+Google Cloud audit, platform, and application logs management.
+Cloud Monitoring
+Infrastructure and application health with rich metrics.
+Error Reporting
+Application error identification and analysis.
+Managed Service for Prometheus
+Fully-managed Prometheus on Google Cloud.
+Cloud Trace
+Tracing system collecting latency data from applications.
+Cloud Profiler
+CPU and heap profiler for analyzing application performance.
+Cloud Quotas
+Manage quotas for all Google Cloud services.
+AppSheet
+No-code development platform to build and extend applications.
+AppSheet Automation
+Build automations and applications on a unified platform.
+Collaboration and productivity tools for individuals and organizations.
+ChromeOS, Chrome browser, and Chrome devices built for business.
+Sensitive Data Protection
+Discover, classify, and protect your valuable data assets.
+Mandiant Managed Defense
+Find and eliminate threats with confidence 24x7.
+Google Threat Intelligence
+Know who’s targeting you.
+Security Command Center
+Platform for defending against threats to your Google Cloud assets.
+Cloud Key Management
+Manage encryption keys on Google Cloud.
+Mandiant Incident Response
+Minimize the impact of a breach.
+Chrome Enterprise Premium
+Get secure enterprise browsing with extensive endpoint visibility.
+Assured Workloads
+Compliance and security controls for sensitive workloads.
+Google Security Operations
+Detect, investigate, and respond to cyber threats.
+Mandiant Consulting
+Get expert guidance before, during, and after an incident.
+See all security and identity products
+Cloud Functions
+Platform for creating functions that respond to cloud events.
+API Gateway
+Develop, deploy, secure, and manage APIs with a fully managed gateway.
+Block Storage
+High-performance storage for AI, analytics, databases, and enterprise applications.
+Filestore
+File storage that is highly scalable and secure.
+Persistent Disk
+Block storage for virtual machine instances running on Google Cloud.
+Cloud Storage for Firebase
+Object storage for storing and serving user-generated content.
+Local SSD
+Block storage that is locally attached for high-performance needs.
+Google Cloud Managed Lustre
+High performance managed parallel file service.
+Google Cloud NetApp Volumes
+File storage service for NFS, SMB, and multi-protocol environments.
+Backup and DR Service
+Service for centralized, application-consistent data protection.
+Save money with our transparent approach to pricing
+Google Cloud's pay-as-you-go pricing offers automatic savings based on monthly usage and discounted rates for prepaid resources. Contact us today to get a quote.
+Request a quote
+Pricing overview and tools
+Google Cloud pricing
+Pay only for what you use with no lock-in.
+Pricing calculator
+Calculate your cloud savings.
+Google Cloud free tier
+Explore products with free monthly usage.
+Cost optimization framework
+Get best practices to optimize workload costs.
+Cost management tools
+Tools to monitor and control your costs.
+Product-specific Pricing
+See full price list with 100+ products
+Learn & build
+Google Cloud Free Program
+$300 in free credits and 20+ free products.
+Solution Generator
+Get AI generated solution recommendations.
+Quickstarts
+Get tutorials and walkthroughs.
+Blog
+Read our latest product news and stories.
+Learning Hub
+Grow your career with role-based training.
+Google Cloud certification
+Prepare and register for certifications.
+Cloud computing basics
+Learn more about cloud computing basics.
+Cloud Architecture Center
+Get reference architectures and best practices.
+Connect
+Innovators
+Join Google Cloud's developer program.
+Developer Center
+Stay in the know and stay connected.
+Events and webinars
+Browse upcoming and on demand events.
+Google Cloud Community
+Ask questions, find answers, and connect.
+Consulting and Partners
+Google Cloud Consulting
+Work with our experts on cloud projects.
+Google Cloud Marketplace
+Deploy ready-to-go solutions in a few clicks.
+Find a partner
+Explore the benefits of working with a partner.
+Google Cloud partners
+Learn about the ecosystem and resources.
+Overview
+arrow_forward
+Solutions
+Products
+Pricing
+Resources
