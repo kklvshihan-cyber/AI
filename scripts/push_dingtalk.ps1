@@ -68,20 +68,21 @@ if (-not (Test-Path -LiteralPath $ReportPath)) {
     exit 1
 }
 
-$content = Get-Content -LiteralPath $ReportPath -Raw -Encoding UTF8
+$resolvedReportPath = (Resolve-Path -LiteralPath $ReportPath).Path
+[string]$content = [System.IO.File]::ReadAllText($resolvedReportPath, [System.Text.Encoding]::UTF8)
 if ([string]::IsNullOrWhiteSpace($content)) {
     Write-Output "Report file is empty; skipping DingTalk push."
     exit 0
 }
 
-$dateTag = [System.IO.Path]::GetFileNameWithoutExtension($ReportPath)
+$dateTag = [System.IO.Path]::GetFileNameWithoutExtension($resolvedReportPath)
 if ([string]::IsNullOrWhiteSpace($Title)) {
-    $Title = "AI & SaaS 每日优惠日报 ($dateTag)"
+    [string]$Title = "AI & SaaS 每日优惠日报 ($dateTag)"
 }
 
 # DingTalk markdown limit safety (~18,000 chars, keep concise under 12,000)
 if ($content.Length -gt 12000) {
-    $content = $content.Substring(0, 11900) + "`n`n...（内容较长，完整版请查看本地报告：$ReportPath）"
+    [string]$content = $content.Substring(0, 11900) + "`n`n...（内容较长，完整版请查看本地报告：$resolvedReportPath）"
 }
 
 # Build signed URL if DINGTALK_SECRET is provided
