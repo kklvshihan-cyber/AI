@@ -1,7 +1,22 @@
 {
   "version": 2,
-  "updated_at": null,
-  "urls": {},
-  "fingerprints": {},
-  "titles": {}
+  "updated_at": "2026-12-22T03:50:23.386991+00:00",
+  "urls": {
+    "https://aiwyp.com/news/llm-promo-daily-2026-12-22": "2026-12-22T03:50:23.386880+00:00",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT09WdnVEb1d0UzdNZzJERVpUVkUxWDBlRTFpYWhGVzZtcTFzeWw2MFhYUzl4YUd4bEhtS3pyR3hkdWJLaGJMdXZoMnZOS0tKNU80dkN5dG9BVVlxaWlWeER1c1lIcFJqYlVMWjBGSm93SDY2X1Bwbll5MGxPd1lLYzZpWTVZYzF2LWFFTURSLThKb3JXNHNnU1dlWG9DaGVfN1NTUkwwdWVMVFd4TVRpVVNiYVloTGxqWGtDYmFXbDBTLUpX?oc=5": "2026-12-22T03:50:23.386804+00:00",
+    "https://x.com/zefirium/status/2135068273406316981": "2026-12-22T03:50:23.386905+00:00"
+  },
+  "fingerprints": {
+    "01b6bd81e44ecdeaa5331bd251b6cec3": "2026-12-22T03:50:23.386804+00:00",
+    "3722e33cd8f93300878b17b93b39f5a0": "2026-12-22T03:50:23.386905+00:00",
+    "6310de92e97b5f43ef4a99b882c85eb6": "2026-12-22T03:50:23.386880+00:00"
+  },
+  "titles": {
+    "anthropic plays santa with 2x claude usage and a limit reset but there is a catch notebookcheck": "2026-12-22T03:50:23.386804+00:00",
+    "anthropic 推出 claude 限时 2 倍使用额度及额度重置福利": "2026-12-22T03:50:23.386804+00:00",
+    "claude 假日用量福利 最高 2 倍用量上限与免费重置": "2026-12-22T03:50:23.386880+00:00",
+    "zefirium zefi on x get chatgpt plus openai skydive 100 mo free 1 day ago who s eligible for the free plus month": "2026-12-22T03:50:23.386905+00:00",
+    "模型促销日报 2026年12月22日 claude翻倍 ai工具猫": "2026-12-22T03:50:23.386880+00:00",
+    "获取 1 个月免费 chatgpt plus 与 openai skydive 权限": "2026-12-22T03:50:23.386905+00:00"
+  }
 }
