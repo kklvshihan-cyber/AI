@@ -2,10 +2,15 @@
 
 from __future__ import annotations
 
+import base64
+import hashlib
+import hmac
 import html
 import logging
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Sequence
+from urllib.parse import quote_plus
 
 import requests
 
@@ -200,11 +205,24 @@ def _build_webhook_payload(
     }
 
 
+def _sign_dingtalk_url(webhook_url: str, secret: str, timestamp_ms: int | None = None) -> str:
+    """Append DingTalk HMAC-SHA256 timestamp & sign query params when DINGTALK_SECRET is set."""
+    if not secret:
+        return webhook_url
+    ts = str(timestamp_ms if timestamp_ms is not None else int(time.time() * 1000))
+    string_to_sign = f"{ts}\n{secret}".encode("utf-8")
+    digest = hmac.new(secret.encode("utf-8"), string_to_sign, digestmod=hashlib.sha256).digest()
+    sign = quote_plus(base64.b64encode(digest).decode("utf-8"))
+    sep = "&" if "?" in webhook_url else "?"
+    return f"{webhook_url}{sep}timestamp={ts}&sign={sign}"
+
+
 def send_webhook(
     webhook_url: str,
     deals: Sequence[VerifiedDeal],
     webhook_type: str = "auto",
     tag: str = "",
+    dingtalk_secret: str = "",
     timeout: int = 15,
 ) -> bool:
     """Send formatted deals to Feishu/DingTalk/WeCom/Slack/Discord or a generic JSON Webhook."""
@@ -215,12 +233,21 @@ def send_webhook(
     resolved_type = _detect_webhook_type(webhook_url, webhook_type)
     markdown_text = format_deals_markdown(deals, date_str=date_str, tag=tag)
     payload = _build_webhook_payload(resolved_type, markdown_text, deals, date_str)
+    target_url = _sign_dingtalk_url(webhook_url, dingtalk_secret) if resolved_type == "dingtalk" else webhook_url
 
     try:
-        resp = requests.post(webhook_url, json=payload, timeout=timeout)
+        resp = requests.post(target_url, json=payload, timeout=timeout)
         if not (200 <= resp.status_code < 300):
             logger.error("[Webhook:%s] Failed: HTTP %s %s", resolved_type, resp.status_code, resp.text)
             return False
+        if resolved_type == "dingtalk":
+            try:
+                body = resp.json()
+                if isinstance(body, dict) and body.get("errcode", 0) != 0:
+                    logger.error("[Webhook:dingtalk] API error: %s", body)
+                    return False
+            except ValueError:
+                pass
     except Exception as exc:
         logger.error("[Webhook:%s] Request error: %s", resolved_type, exc)
         return False

@@ -20,3 +20,6 @@ Thumbs.db
 # Test caches
 .pytest_cache/
 .coverage
+
+# Local generated markdown reports (from local Antigravity automation)
+reports/

@@ -164,6 +164,7 @@ python -m unittest discover -s tests -v
 | `TELEGRAM_BOT_TOKEN` | 推送必填* | Telegram `@BotFather` 创建机器人获取的 Token |
 | `TELEGRAM_CHAT_ID` | 推送必填* | 接收消息的 Chat ID（个人/群组/频道） |
 | `WEBHOOK_URL` | 可选* | 飞书 / 钉钉 / 企业微信 / Slack / Discord / 自定义 Webhook 地址 |
+| `DINGTALK_SECRET` | 可选 | 若钉钉机器人启用了「加签」安全设置，填入 `SEC` 开头密钥；使用「自定义关键词（如 `优惠`）」时留空 |
 | `TAVILY_API_KEY` | 可选 | [Tavily](https://app.tavily.com/) 搜索 Key（留空自动回退 DuckDuckGo） |
 | `X_BEARER_TOKEN` | 可选 | X API v2 Bearer Token（留空自动回退搜索或 RSSHub） |
 | `X_RSSHUB_BASE_URL` | 可选 | 自建 RSSHub 实例地址（如 `https://your-rsshub.example.com`） |
@@ -177,4 +178,12 @@ python -m unittest discover -s tests -v
 1. 进入 **Settings** → **Actions** → **General** → **Workflow permissions**，确认启用 **Read and write permissions**（用于自动提交 `data/` 与 `snapshots/`）。
 2. 进入 **Actions** → **Daily AI & SaaS Deals Monitor** → 点击 **Run workflow**：
    - 建议先选 `mode: heavy` 且 `dry_run: false` 跑一次，自动初始化 `snapshots/` 基线文件并提交回仓库。
-   - 再选 `mode: fast` + `dry_run: true` 预览快速源筛选效果，确认无误后日常就会在每天北京时间 **09:00**（UTC `01:00`）自动运行。
+   - 再选 `mode: fast` + `dry_run: true` 预览快速源筛选效果，确认无误后日常就会在每天北京时间 **08:00**（UTC `00:00`）自动运行。
+
+### 钉钉机器人快速配置说明
+- **自定义关键词模式（推荐）**：在钉钉群机器人安全设置中添加关键词 `优惠`，仅需填写 `WEBHOOK_URL`（GitHub Secrets 或本地 `.env`）。
+- **加签模式**：同时填写 `WEBHOOK_URL` 和 `DINGTALK_SECRET`（`SEC` 开头密钥），程序与本地脚本 `scripts/push_dingtalk.ps1` 均会自动计算 HMAC-SHA256 签名。
+- **本地单独测试钉钉推送（免 Python 依赖）**：
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File scripts/push_dingtalk.ps1 -ReportPath reports/2026-12-22.md
+  ```

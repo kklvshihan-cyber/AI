@@ -19,6 +19,7 @@ from pipeline.dedup import (
 from pipeline.notifier import (
     _build_webhook_payload,
     _detect_webhook_type,
+    _sign_dingtalk_url,
     format_deals_markdown,
     format_deals_telegram_chunks,
 )
@@ -266,6 +267,13 @@ class TestVerifierAndNotifier(unittest.TestCase):
 
         md = format_deals_markdown([deal], date_str="2026-12-22")
         self.assertEqual(_detect_webhook_type("https://open.feishu.cn/open-apis/bot/v2/hook/x", "auto"), "feishu")
+        self.assertEqual(_detect_webhook_type("https://oapi.dingtalk.com/robot/send?access_token=abc", "auto"), "dingtalk")
+        signed = _sign_dingtalk_url(
+            "https://oapi.dingtalk.com/robot/send?access_token=abc",
+            "SECtestsecret",
+            timestamp_ms=1700000000000,
+        )
+        self.assertIn("timestamp=1700000000000&sign=", signed)
         payload = _build_webhook_payload("generic", md, [deal], "2026-12-22")
         self.assertEqual(payload["count"], 1)
         self.assertEqual(json.loads(json.dumps(payload))["deals"][0]["source_tier"], "community_ugc")

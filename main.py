@@ -238,6 +238,7 @@ def run_pipeline(
         verified_deals,
         webhook_type=settings.webhook_type,
         tag=tag,
+        dingtalk_secret=settings.dingtalk_secret,
     ):
         notify_ok = True
 

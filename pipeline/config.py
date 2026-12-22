@@ -271,6 +271,7 @@ class Settings:
     telegram_chat_id: str = field(default_factory=lambda: os.getenv("TELEGRAM_CHAT_ID", "").strip())
     webhook_url: str = field(default_factory=lambda: os.getenv("WEBHOOK_URL", "").strip())
     webhook_type: str = field(default_factory=lambda: os.getenv("WEBHOOK_TYPE", "auto").strip().lower())
+    dingtalk_secret: str = field(default_factory=lambda: os.getenv("DINGTALK_SECRET", "").strip())
     notify_when_empty: bool = field(default_factory=lambda: _env_bool("NOTIFY_WHEN_EMPTY", False))
 
     extra_vendors: List[str] = field(default_factory=list)
