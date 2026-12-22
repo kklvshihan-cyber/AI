@@ -73,7 +73,7 @@ jobs:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
           DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
           # 可选非敏感变量
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           STATE_BACKEND: ${{ vars.STATE_BACKEND || 'json' }}
           WEBHOOK_TYPE: ${{ vars.WEBHOOK_TYPE || 'auto' }}
           ENABLE_RSS: ${{ vars.ENABLE_RSS || 'true' }}
@@ -143,7 +143,7 @@ jobs:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
           DINGTALK_SECRET: ${{ secrets.DINGTALK_SECRET }}
           # 可选非敏感变量
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           STATE_BACKEND: ${{ vars.STATE_BACKEND || 'json' }}
           WEBHOOK_TYPE: ${{ vars.WEBHOOK_TYPE || 'auto' }}
           NOTIFY_WHEN_EMPTY: ${{ vars.NOTIFY_WHEN_EMPTY || 'false' }}

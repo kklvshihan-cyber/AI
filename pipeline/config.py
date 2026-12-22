@@ -221,7 +221,7 @@ class Settings:
 
     # Gemini
     gemini_api_key: str = field(default_factory=lambda: os.getenv("GEMINI_API_KEY", "").strip())
-    gemini_model: str = field(default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip())
+    gemini_model: str = field(default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip())
 
     # Dedup / State
     state_backend: str = field(default_factory=lambda: os.getenv("STATE_BACKEND", "json").strip().lower())
