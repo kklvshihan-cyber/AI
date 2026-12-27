@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-26T13:37:33.038850+00:00",
+  "updated_at": "2026-12-27T13:40:26.076579+00:00",
   "urls": {
     "https:///go/v1/AVLF3-YT0gLfay_CwAFgh8kYBbAjh9X49YJKUZ6Pg4Sotb6VptR7zNwuz8TT93OEMLrhd9Kiy5LmQCPJ7CjOq024W-CpZjKoobBJ1I0Y4rzb9JMaIGgfiRJr7gRzO8k3wTv9whm1RlCwv61UUjsqcczOPvvWZJW7HDmQxXQc-7vSvAreen935vqtftJIIGaiNxxDBpqS17rTdYB75TAeBA": "2026-12-26T13:37:33.038616+00:00",
     "https:///go/v1/AVLF3-YT0gLfay_CwAFgh8kYBbAjh9X49YJKUZ6PgJiXouqIdehUaJ8-DCQakMf1wM-e7_F-9hRF1i4TDrD8hIdzWbGE1e8G_gjsU68ek_wLp4EtEYKDf63TbQk5ADyDPV82UESjfDoTm2NvEbtNokbfAR5L__afBzdVZTAe5DJ9YAA8NUbDIB9R-iugxNwFqM___Dr60aoPLiqixlYhx5075vePtOfJ9cxTuEP3zgGUwbCqfdbXblbFpw3428sJ": "2026-12-26T13:37:33.038711+00:00",
@@ -30,6 +30,7 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5M00zZWZ6OWgtWWVOUTBRWm1iUktaQVZtOTFldC1rOFdmU3RYS0h6YktUMmRheDhPUzAzRDZnd1dwWFAyaGwwT2hUR2ZtQzlKdnJGR3lTbmtxaDNibUhSY1VjbjJWemNuSFQ4SEx3?oc=5": "2026-12-25T13:45:23.974918+00:00",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxV2N2M0k1LTd2RF9uVnpKVk1abG80TEpfNzh2aGxFVWxxd2pmNy1oZkRhZWp1SEk3djQyUmFHbXhTYkJ1RUZLdmU3aU00c2xWanVHMjFOT3d6S3hOdEpyMklvYzVFWDFYWTJTZXBVUEU1SzJ3Tmc?oc=5": "2026-12-25T13:45:23.975025+00:00",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5": "2026-12-25T13:45:23.974995+00:00",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGEzTEVXQTcxTk5fMXQtOUh2cEQ4SWJrSDAtN3RZeDdvdkQzQUdOb1hFVUJpQVRMalgzcm9US1VuMjBPS2Z5d1Z5bUpEdl9ScFF6bUlKb1hGckp6NWc1TFV1MkFpakI0dl9SUjNfckYyS01jWU50Q0dRYWZKZllfRVJHOWs?oc=5": "2026-12-27T13:40:26.076402+00:00",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnJiVElPRmhzR2JPZjBDUjBQb2xTcnBJLTFTaTVrMGhUYk1jZllFYmxyZWdXUHF2ang1NUVEY1ZsSlAwWjlDWjNYVmNQUlhIX2ZtWFhTeWJsLWdwVE1xeUNvd0tDSC1Vbi1NNVJDOFI1dzZKUE1RTWdjU0tQRThkOC00UEZWZS1q?oc=5": "2026-12-25T13:45:23.974777+00:00",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFRRVnF1X242WE9jTkdTeGtCU3BIV2duWUdVNzNQblJRN2RIbmZWOHFQM1Nld0FZa21WVTVRQXJPWmJQRmNYaXJ5aDZXRjk2OVJiTnhKWTJEWXVWb2o3T1RBVkdmRkh4UGlSelFPS0FyZHROejBzRUYyaFJYUTRDREhsRks5dUE5TS1aRXlDb1BCaWVxdFlSSHVtQnBnWEtSZklDRXIwc2ZPdw?oc=5": "2026-12-26T13:37:33.038507+00:00",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0RqQ0VOR3NMUDByaDduU0NfUUZfYk1MTDVaYkNZR2Z1OGstSmRCTXFWQnZubkZhTk5LMDd6aEVEUUNUa1dSdS1hOTNERHNMVjFVVnNSdkVyaWxDYWI5dnNwM1h1emlzcXA2OUhHTVhtRkdYNVFOdkVBZlJUb3JFcDZNOTMwQzJOVnVxQ3lZdlhQb1k4cHJnOUgwWnk2N08yOHU5Uk56Z0EwdEppYzVBM1BRUWVCSDJfOXhZSjh6TQ?oc=5": "2026-12-25T13:45:23.975138+00:00",
@@ -52,6 +53,7 @@
     "1318d2e6a34bf081b4cb993b4f4772a3": "2026-12-26T13:37:33.038711+00:00",
     "173b2bcb0e0d65e230ef8989f9094f69": "2026-12-25T13:45:23.974995+00:00",
     "1c46b139261d1bd17d2b186581795e38": "2026-12-25T13:45:23.974777+00:00",
+    "1d04d0f7329e94ae4da27bebfdea90de": "2026-12-27T13:40:26.076402+00:00",
     "226036e19209df28496af32028662342": "2026-12-26T13:37:33.038586+00:00",
     "3722e33cd8f93300878b17b93b39f5a0": "2026-12-22T03:50:23.386905+00:00",
     "38b4eda153642301d5b20b6e4371f02d": "2026-12-22T13:52:22.487409+00:00",
@@ -88,7 +90,9 @@
     "ai pricing tracker december 2026 chatgpt claude gemini prices limits axis intelligence": "2026-12-24T13:50:54.780713+00:00",
     "ai 价格追踪器 2026年12月 chatgpt claude gemini 价格与限制": "2026-12-24T13:50:54.780713+00:00",
     "akash_onchain akash on x holy shit gemini ai pro student offer ends 13 hours ago holy shit gemini ai pro student offer": "2026-12-22T13:52:22.487409+00:00",
+    "anthropic gives eligible paid claude users a usage reset and temporary usage savings online tech tips": "2026-12-27T13:40:26.076402+00:00",
     "anthropic plays santa with 2x claude usage and a limit reset but there is a catch notebookcheck": "2026-12-22T03:50:23.386804+00:00",
+    "anthropic 为符合条件的付费 claude 用户提供使用额度重置与临时额度优惠": "2026-12-27T13:40:26.076402+00:00",
     "anthropic 向开源开发者免费赠送 6 个月 claude ultra": "2026-12-23T13:50:57.889327+00:00",
     "anthropic 推出 claude 限时 2 倍使用额度及额度重置福利": "2026-12-22T03:50:23.386804+00:00",
     "antinuous 联合 openai 提供高达 5 000 美元迁移积分": "2026-12-25T13:45:23.974955+00:00",
